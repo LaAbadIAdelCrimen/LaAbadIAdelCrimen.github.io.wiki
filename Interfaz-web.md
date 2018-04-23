@@ -4,7 +4,7 @@ Los comandos implementados actualmente son:
 
 * dump
 Vuelca un JSON con la información visible en pantalla. Se intenta que la IA tenga la misma info que tendría un jugador humano.
-* cmd/[ADI_
+* cmd/[ADI_BEeFQR\0]
 A Avanzar, equivalente a un jugador humano pulsando el cursor arriba
 D Girar derecha, equivalente a un jugador humano pulsando el cursor derecho
 I Girar izquierda, equivalente a un jugador humano pulsando el cursor izquierdo

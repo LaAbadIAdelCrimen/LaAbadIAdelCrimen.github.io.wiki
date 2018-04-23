@@ -5,20 +5,17 @@ Los comandos implementados actualmente son:
 * dump
 Vuelca un JSON con la información visible en pantalla. Se intenta que la IA tenga la misma info que tendría un jugador humano.
 * cmd/[ADI_BEeFQR\0]
-A Avanzar, equivalente a un jugador humano pulsando el cursor arriba
-D Girar derecha, equivalente a un jugador humano pulsando el cursor derecho
-I Girar izquierda, equivalente a un jugador humano pulsando el cursor izquierdo
-B Mover a Adso en la dirección a la que mira Guillermo. Equivalente a un jugador humano pulsando el cursor abajo
-_ Coger o dejar objetos. Equivalente a un jugador humano pulsando la barra espaciadora. Creo que hay un bug y se queda pulsado indefinidamente
-E
-e
-activar y desactivar el volcado de estado. Esto lo debería documentar JT
-Q
-R
-Equivalente a un jugador humano pulsando las teclas Q y R
-\0
-NOP
-F de fin. Equivalente a un jugador humano pulsando la tecla ESC para abortar el juego.  ¿funciona?
+  * A Avanzar, equivalente a un jugador humano pulsando el cursor arriba
+  * D Girar derecha, equivalente a un jugador humano pulsando el cursor derecho
+  * I Girar izquierda, equivalente a un jugador humano pulsando el cursor izquierdo
+  * B Mover a Adso en la dirección a la que mira Guillermo. Equivalente a un jugador humano pulsando el cursor abajo
+  * _ Coger o dejar objetos. Equivalente a un jugador humano pulsando la barra espaciadora. Creo que hay un bug y se queda pulsado indefinidamente
+  * E
+  * e activar y desactivar el volcado de estado. Esto lo debería documentar JT
+  * Q
+  * R Equivalente a un jugador humano pulsando las teclas Q y R
+  * \0 NOP
+  * F de fin. Equivalente a un jugador humano pulsando la tecla ESC para abortar el juego.  ¿funciona?
 * fin
 Terminar la partida. No está implementado del todo correctamente aún.
 * save

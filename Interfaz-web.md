@@ -19,11 +19,16 @@ Vuelca un JSON con la información visible en pantalla. Se intenta que la IA ten
 * fin
 Terminar la partida. No está implementado del todo correctamente aún.
 * save
-Grabar la partida. Ahora mismo deja el archivo abadia0.save en local y es responsabilidad del agente recogerlo.
-En el futuro debería devolver el archivo en la respuesta HTTP
+Grabar la partida. ~~Ahora mismo deja el archivo abadia0.save en local y es responsabilidad del agente recogerlo.
+En el futuro debería devolver el archivo en la respuesta HTTP~~
 * load
-Grabar la partida. Ahora mismo deja el archivo abadia0.save en local y es responsabilidad del agente copiar previamente la partida a cargar.
-En el futuro debería ser un POST y recibir el archivo en la petición HTTP
+Grabar la partida. ~~Ahora mismo deja el archivo abadia0.save en local y es responsabilidad del agente copiar previamente la partida a cargar. En el futuro debería ser un POST y recibir el archivo en la petición HTTP~~
+* saveJSON Igual que save pero el snapshot viene embebido en un JSON.
+* loadJSON Igual que load pero el snapshot viene embebido en un JSON.
+    es necesario que se respeten los cambios de línea del snapshot. Ejemplo de uso
+`curl http://localhost:4477/saveJSON > crow.save.json`
+`curl -v -X POST  -T crow.save.json http://localhost:4477/loadJSON`
+
 * reset
 Reinicia la partida. Hay varios problemas por resolver.
 

@@ -1,8 +1,12 @@
+Lo primero es obtener un ejecutable, bien [compilando](https://github.com/LaAbadIAdelCrimen/LaAbadIAdelCrimen.github.io/wiki/Instrucciones-para-compilar-VigasocoSDL), descargando una [_release_](pending) o usando [Docker](es:Docker)
+
 Vigasoco es un framework genérico para emular diferentes juegos, por lo que el primer argumento es el _driver_ del juego simulado. 
 
 `./VigasocoSDL abadia`
 
 Adicionalmente se tiene un sistema de _plugins_ para manejar audio, video y entrada. En el caso de abadIA se busca un entorno lo más _headless_ posible para que un agente pueda jugar muchas partidas por lo que el motor de juego podría estar ejecutándose en remoto (máquina virtual, contenedor en la nube, etc.) dónde no siempre tenemos (ni queremos) tarjeta gráfica ni tarjeta de sonido ni un entorno de escritorio gráfico. 
+
+`./VigasocoSDL abadia -video
 
 ## Audio
 
@@ -54,3 +58,5 @@ Asegurate de no tener ningún valor asociado a la variable DISPLAY para que libc
 Por último y aunque sigamos usando SDL y dependiendo de tener las librerías de X-Windows instaladas, se puede desactivar la salida de SDL.
  
 `SDL_VIDEODRIVER=dummy ./VigasocoSDL -audio:NULLAudioPlugin.so,NULLAudioPlugin -input:libVigasocoFakeInputPlugin.so,FakeInputPlugin`
+
+Esta es la línea de comando que usa por defecto la versión [Docker](es:Docker)

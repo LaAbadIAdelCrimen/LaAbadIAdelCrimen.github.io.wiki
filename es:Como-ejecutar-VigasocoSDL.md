@@ -1,4 +1,4 @@
-Lo primero es obtener un ejecutable, bien [compilando](https://github.com/LaAbadIAdelCrimen/LaAbadIAdelCrimen.github.io/wiki/Instrucciones-para-compilar-VigasocoSDL), descargando una [_release_](pending) o usando [Docker](es:Docker)
+Lo primero es obtener un ejecutable, bien [compilando](https://github.com/LaAbadIAdelCrimen/LaAbadIAdelCrimen.github.io/wiki/es:Instrucciones-para-compilar-VigasocoSDL), descargando una [_release_](pending) o usando [Docker](es:Docker)
 
 Vigasoco es un framework genérico para emular diferentes juegos, por lo que el primer argumento es el _driver_ del juego simulado. 
 
